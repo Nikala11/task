@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(77, 3, 89);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.app {
+  width: 100%;
+  max-width: 520px;
+}
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+.header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.2s;
+}
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(77, 3, 89);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover {
+  background: rgb(51, 1, 59);
+}
+.tasks-section, .summary-section {
+  margin-top: 15px;
+}
+.tasks-section h2, .summary-section h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+#tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.task {
+  padding: 12px;
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  animation: fadeIn 0.3s ease;
+}
+.task button {
+  background: rgba(255,255,255,0.2);
+  margin-top: 5px;
+}
+.pending {
+  background: blue;
+}
+.completed {
+  background: green;
+}
+.overdue {
+  background: red;
+}
+#summary {
+  text-align: center;
+  font-weight: bold;
+  color: #444;
+  margin-top: 10px;
+}

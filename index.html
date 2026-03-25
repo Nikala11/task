@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>დავალებების მართვა</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1>დავალებების მართვა</h1>
+        </header>
+
+        <main class="container">
+            <div class="input-group">
+                <input type="text" id="taskName" placeholder="დავალების სახელი">
+                <input type="number" id="taskTime" placeholder="შესრულების დრო(წამებში)">
+                <button onclick="addTask()">დამატება</button>
+            </div>
+            <section class="tasks-section">
+                <div id="tasks"></div>
+            </section>
+            <section class="summary-section">
+                <div id="summary"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
